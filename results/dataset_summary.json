@@ -1,0 +1,13 @@
+{
+  "dataset_dir": "C:\\Users\\M MANIKANTA\\OneDrive\\Desktop\\SPINAL TUMOR CLASSIFICATION USING DEEP LEARNING\\data\\synthetic_demo",
+  "is_synthetic_demo": true,
+  "class_counts": {
+    "Astrocytoma": 60,
+    "Ependymoma": 60,
+    "Hemangioblastoma": 60
+  },
+  "total_images": 180,
+  "train_count": 126,
+  "val_count": 27,
+  "test_count": 27
+}

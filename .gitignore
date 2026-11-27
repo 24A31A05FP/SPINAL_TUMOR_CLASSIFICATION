@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets & Trained Models
+data/Astrocytoma/
+data/Ependymoma/
+data/Hemangioblastoma/
+data/synthetic_demo/
+models/*.keras
+models/*.h5
+
+# Pytest
+.pytest_cache/

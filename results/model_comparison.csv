@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+CNN,0.3704,0.2867,0.3704,0.2371
+MobileNetV2,1.0,1.0,1.0,1.0
+ResNet50,1.0,1.0,1.0,1.0
