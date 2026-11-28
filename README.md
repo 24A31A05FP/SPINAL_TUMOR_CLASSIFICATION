@@ -1,5 +1,7 @@
 # SPINAL TUMOR CLASSIFICATION USING MACHINE LEARNING
 
+# 🌐 Live Website: [Spinal Tumor Classification – Live Demo](https://spinaltumorclassification-mvd8gckhfa7klowmeb749k.streamlit.app/)
+
 An end-to-end academic deep learning project that classifies spinal MRI images into **Astrocytoma**, **Ependymoma**, and **Hemangioblastoma** using **Custom CNN**, **MobileNetV2**, and **ResNet50**, complete with a **Streamlit** medical AI dashboard.
 
 ---
